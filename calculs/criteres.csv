@@ -1,0 +1,41 @@
+﻿Dimension_ID,Criterion_ID,Criterion,Maroc,France,Nigéria,Égypte
+D1,D1.1,Définition juridique,0.5,0.5,0.5,1
+D1,D1.2,Paiement électronique,1,1,1,1
+D1,D1.3,Crédit digital,0.5,0.5,1,1
+D1,D1.4,Crowdfunding,1,1,1,0.5
+D1,D1.5,Intermédiation numérique,0.5,0.5,0.5,0.5
+D2,D2.1,Autorisation préalable,1,1,1,1
+D2,D2.2,Capital minimum,0.5,1,1,1
+D2,D2.3,Gouvernance,0.5,1,1,1
+D2,D2.4,Accès au marché,0.5,1,1,1
+D2,D2.5,Procédure agrément,0.5,1,1,1
+D3,D3.1,Autorités,1,1,1,1
+D3,D3.2,Reporting,0.5,1,1,1
+D3,D3.3,Inspections,0.5,1,1,0.5
+D3,D3.4,Sanctions,0.5,1,1,1
+D3,D3.5,Coordination,0.5,1,1,0.5
+D4,D4.1,Statut crypto,0.5,1,1,1
+D4,D4.2,Échange,0.5,1,1,1
+D4,D4.3,Conservation,0,1,1,0.5
+D4,D4.4,Émission,0.5,1,1,1
+D4,D4.5,Stablecoins,0.5,1,1,0.5
+D5,D5.1,Statut DeFi,0.5,0.5,0.5,0.5
+D5,D5.2,Smart contracts,0.5,0.5,0.5,0.5
+D5,D5.3,Prêt DeFi,0,0,0.5,0
+D5,D5.4,Responsabilité,0.5,0.5,0.5,0.5
+D5,D5.5,Gouvernance décentralisée,ND,0,0.5,ND
+D6,D6.1,Transparence,1,1,1,0.5
+D6,D6.2,Réclamations,0.5,1,1,1
+D6,D6.3,Protection fonds,0.5,1,1,0.5
+D6,D6.4,Données personnelles,1,1,1,0.5
+D6,D6.5,Cybersécurité,0.5,1,1,1
+D7,D7.1,Sandbox,0,0.5,1,1
+D7,D7.2,Admission,0,0.5,1,0.5
+D7,D7.3,Expérimentation,0,0.5,1,0.5
+D7,D7.4,Sortie,0,0.5,1,0.5
+D7,D7.5,Accompagnement agrément,0,0.5,1,0.5
+D8,D8.1,KYC,1,1,1,1
+D8,D8.2,Surveillance transactions,1,1,1,1
+D8,D8.3,Déclaration soupçon,1,1,1,1
+D8,D8.4,Obligations VASP,NA,1,1,NA
+D8,D8.5,Travel Rule,NA,1,1,NA

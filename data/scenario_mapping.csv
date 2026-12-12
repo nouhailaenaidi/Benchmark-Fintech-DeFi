@@ -1,0 +1,14 @@
+Reform_ID,Title,Criterion_ID,Reference,Type,Conditions
+REC1,Clarifier statut des cryptoactifs et articulation des règles existantes,D4.1,2-D4.1,Hypothèse adaptation,Vérifier adoption 42-25 et compatibilité change
+REC2,Formaliser mécanisme BAM-AMMC et échanges d’informations,D3.5,3-D3.5,Hypothèse adaptation,Vérifier conventions marocaines existantes
+REC3,"Étudier sandbox coordonné, au-delà du guide Fintech",D7.1,4-D7.1,Hypothèse adaptation,Confirmer dispositifs marocains existants
+REC4,"Prévoir réserves, liquidité et remboursement selon catégories",D4.5,3-D4.5,Hypothèse adaptation,"Règles de change, régime de licence, analyse proportionnalité"
+REC5,Adapter obligations de traçabilité aux PSCA assujettis,D8.5,3-D8.5,Hypothèse adaptation,Vérifier état de la transposition nationale et données
+REC6,"Renforcer exigences proportionnées, notification et gestion fournisseurs ICT",D6.5,2-D6.5,Hypothèse adaptation,Ne pas transposer intégralement DORA sans analyse périmètre
+REC7,Définir audit et responsabilités des acteurs qui contrôlent les protocoles,D5.2,3-D5.2,Hypothèse adaptation,Distinguer protocole autonome et prestataire; clarifier exclusion article 4 du projet
+REC8,Étendre procédures de plainte aux services crypto autorisés le cas échéant,D6.2,4-D6.2,Hypothèse adaptation,Comparer dispositifs de médiation déjà applicables
+P42-D4.1,Projet 42-25 (non applicable),D4.1,MA4,Projet officiel,Promulgation et entrée en vigueur; vérifier version finale. Pas d’effet automatique sur DeFi.
+P42-D4.2,Projet 42-25 (non applicable),D4.2,MA4,Projet officiel,Promulgation et entrée en vigueur; vérifier version finale. Pas d’effet automatique sur DeFi.
+P42-D4.3,Projet 42-25 (non applicable),D4.3,MA4,Projet officiel,Promulgation et entrée en vigueur; vérifier version finale. Pas d’effet automatique sur DeFi.
+P42-D4.4,Projet 42-25 (non applicable),D4.4,MA4,Projet officiel,Promulgation et entrée en vigueur; vérifier version finale. Pas d’effet automatique sur DeFi.
+P42-D4.5,Projet 42-25 (non applicable),D4.5,MA4,Projet officiel,Promulgation et entrée en vigueur; vérifier version finale. Pas d’effet automatique sur DeFi.

@@ -1,0 +1,13 @@
+﻿Recommendation_ID,Référence,Pondération égale,Priorité aux écarts,Priorité à l’impact,Priorité à la transposabilité,Priorité à la faisabilité
+REC3,1,1,1,1,1,1
+REC1,2,4,2,2,3,4
+REC2,3,2,3,4,2,2
+REC9,4,3,4,3,4,3
+REC6,5,5,6,5,6,5
+REC11,6,7,5,6,5,7
+REC8,7,5,8,8,6,5
+REC12,8,8,8,7,8,8
+REC4,9,10,7,9,10,10
+REC10,10,9,10,10,9,9
+REC5,11,11,11,11,11,11
+REC7,12,12,12,12,12,12

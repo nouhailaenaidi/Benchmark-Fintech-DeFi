@@ -1,0 +1,4 @@
+cutoff: '2026-12-11'
+completeness_threshold: 0.8
+coverage_scale: [0, 0.5, 1, ND, NA]
+reference_weights: [35, 25, 25, 15]

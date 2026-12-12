@@ -1,0 +1,11 @@
+Country,Activity,Currency,Minimum,Article,Text_ID,Limit
+France,PSCA classe 1,EUR,50000,MiCA art.67 / annexe IV,FR1,Maximum avec 25 % des frais généraux fixes annuels
+France,PSCA classe 2,EUR,125000,MiCA art.67 / annexe IV,FR1,Maximum avec 25 % des frais généraux fixes annuels
+France,PSCA classe 3,EUR,150000,MiCA art.67 / annexe IV,FR1,Maximum avec 25 % des frais généraux fixes annuels
+Égypte,Initiation / information de compte,EGP,20000000,CBE §2-2-2-3(c),EG4,Capital libéré ou affecté à activité; autres garanties à vérifier
+Maroc,SFC (crowdfunding),MAD,300000,"Loi 15-18 art.7, 3°",MA1,Capital entièrement libéré à constitution; distinct des plafonds de collecte
+France,Établissement paiement — transmission fonds seule,EUR,20000,DSP2 art.7(a),FR8,Fonds propres art.8–9 à considérer
+France,Établissement paiement — initiation,EUR,50000,DSP2 art.7(b),FR8,Fonds propres et assurance selon activité
+France,Établissement paiement — services annexe I 1–5,EUR,125000,DSP2 art.7(c),FR8,Fonds propres art.8–9 à considérer
+Nigéria,DAX — ancien seuil SEC,NGN,500000000,Circulaire 26-1,NG25,Ancien montant de référence; conditions transitoires / nouvelles demandes à vérifier
+Nigéria,DAX — seuil SEC révisé,NGN,2000000000,Circulaire 26-1,NG25,Mise en conformité au plus tard 30/06/2027; ne pas assimiler à seuil exigible identique pour tous au 11/12/2026

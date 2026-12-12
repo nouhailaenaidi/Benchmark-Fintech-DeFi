@@ -1,0 +1,41 @@
+﻿,Dimension_ID,Criterion_ID,Criterion,Maroc,Meilleure pratique,Pays de référence,Écart,Non évalué,Convention 50,Comparable
+0,D1,D1.1,Définition juridique,0.5,100.0,Égypte,50.0,False,False,True
+1,D1,D1.2,Paiement électronique,1,100.0,France / Nigéria / Égypte,0.0,False,False,True
+2,D1,D1.3,Crédit digital,0.5,100.0,Nigéria / Égypte,50.0,False,False,True
+3,D1,D1.4,Crowdfunding,1,100.0,France / Nigéria,0.0,False,False,True
+4,D1,D1.5,Intermédiation numérique,0.5,50.0,France / Nigéria / Égypte,0.0,False,False,True
+5,D2,D2.1,Autorisation préalable,1,100.0,France / Nigéria / Égypte,0.0,False,False,True
+6,D2,D2.2,Capital minimum,0.5,100.0,France / Nigéria / Égypte,50.0,False,False,True
+7,D2,D2.3,Gouvernance,0.5,100.0,France / Nigéria / Égypte,50.0,False,False,True
+8,D2,D2.4,Accès au marché,0.5,100.0,France / Nigéria / Égypte,50.0,False,False,True
+9,D2,D2.5,Procédure agrément,0.5,100.0,France / Nigéria / Égypte,50.0,False,False,True
+10,D3,D3.1,Autorités,1,100.0,France / Nigéria / Égypte,0.0,False,False,True
+11,D3,D3.2,Reporting,0.5,100.0,France / Nigéria / Égypte,50.0,False,False,True
+12,D3,D3.3,Inspections,0.5,100.0,France / Nigéria,50.0,False,False,True
+13,D3,D3.4,Sanctions,0.5,100.0,France / Nigéria / Égypte,50.0,False,False,True
+14,D3,D3.5,Coordination,0.5,100.0,France / Nigéria,50.0,False,False,True
+15,D4,D4.1,Statut crypto,0.5,100.0,France / Nigéria / Égypte,50.0,False,False,True
+16,D4,D4.2,Échange,0.5,100.0,France / Nigéria / Égypte,50.0,False,False,True
+17,D4,D4.3,Conservation,0,100.0,France / Nigéria,100.0,False,False,True
+18,D4,D4.4,Émission,0.5,100.0,France / Nigéria / Égypte,50.0,False,False,True
+19,D4,D4.5,Stablecoins,0.5,100.0,France / Nigéria,50.0,False,False,True
+20,D5,D5.1,Statut DeFi,0.5,50.0,France / Nigéria / Égypte,0.0,False,False,True
+21,D5,D5.2,Smart contracts,0.5,50.0,France / Nigéria / Égypte,0.0,False,False,True
+22,D5,D5.3,Prêt DeFi,0,50.0,Nigéria,50.0,False,False,True
+23,D5,D5.4,Responsabilité,0.5,50.0,France / Nigéria / Égypte,0.0,False,False,True
+24,D5,D5.5,Gouvernance décentralisée,ND,50.0,Nigéria,50.0,True,True,False
+25,D6,D6.1,Transparence,1,100.0,France / Nigéria,0.0,False,False,True
+26,D6,D6.2,Réclamations,0.5,100.0,France / Nigéria / Égypte,50.0,False,False,True
+27,D6,D6.3,Protection fonds,0.5,100.0,France / Nigéria,50.0,False,False,True
+28,D6,D6.4,Données personnelles,1,100.0,France / Nigéria,0.0,False,False,True
+29,D6,D6.5,Cybersécurité,0.5,100.0,France / Nigéria / Égypte,50.0,False,False,True
+30,D7,D7.1,Sandbox,0,100.0,Nigéria / Égypte,100.0,False,False,True
+31,D7,D7.2,Admission,0,100.0,Nigéria,100.0,False,False,True
+32,D7,D7.3,Expérimentation,0,100.0,Nigéria,100.0,False,False,True
+33,D7,D7.4,Sortie,0,100.0,Nigéria,100.0,False,False,True
+34,D7,D7.5,Accompagnement agrément,0,100.0,Nigéria,100.0,False,False,True
+35,D8,D8.1,KYC,1,100.0,France / Nigéria / Égypte,0.0,False,False,True
+36,D8,D8.2,Surveillance transactions,1,100.0,France / Nigéria / Égypte,0.0,False,False,True
+37,D8,D8.3,Déclaration soupçon,1,100.0,France / Nigéria / Égypte,0.0,False,False,True
+38,D8,D8.4,Obligations VASP,NA,100.0,France / Nigéria,50.0,True,True,False
+39,D8,D8.5,Travel Rule,NA,100.0,France / Nigéria,50.0,True,True,False

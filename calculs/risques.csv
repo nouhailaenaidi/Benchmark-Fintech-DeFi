@@ -1,0 +1,10 @@
+﻿Risk,Maroc,France,Nigéria,Égypte
+Blanchiment,ND,1,1,ND
+Conservation,ND,1,0.5,ND
+Crédit,ND,1,0.5,ND
+Fraude,0.5,1,1,ND
+Juridique,0.5,0.5,0.5,0.5
+Liquidité,ND,1,1,ND
+Opérationnel,0.5,1,1,1
+Systémique,ND,0.5,0.5,ND
+Technologique,ND,0.5,0.5,ND

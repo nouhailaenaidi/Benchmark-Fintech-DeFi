@@ -1,0 +1,37 @@
+﻿Country,Risk_ID,Risk,Activity,Expected_Control,Coverage,Text_ID,Article,Evidence,Review_Status
+Maroc,R1,Liquidité,Stablecoins,Réserves et remboursement,ND,,,OCDE 2026 tableau 8.1 : absence de régime stablecoin dédié; contrôle de réserves non démontré. Restriction ≠ garantie prudentielle.,Proposé IA
+France,R1,Liquidité,Stablecoins,Réserves et remboursement,1,FR1,"art. 36,39",Réserves et remboursement des ART; EMT régime distinct,Proposé IA
+Nigéria,R1,Liquidité,Stablecoins,Réserves et remboursement,1,NG9,§§23–24,"Réserves, remboursement, liquidité des stablecoins",Proposé IA
+Égypte,R1,Liquidité,Stablecoins,Réserves et remboursement,ND,,,Contrôle précis non vérifié; restriction ≠ dispositif prudentiel,Proposé IA
+Maroc,R2,Crédit,Prêt digital,Solvabilité,ND,,,Contrôle précis non vérifié; restriction ≠ dispositif prudentiel,Proposé IA
+France,R2,Crédit,Prêt digital,Solvabilité,1,FR16,L312-16,Évaluation de solvabilité et droits relatifs au traitement automatisé pour crédit consommation; pas prêt DeFi.,Proposé IA
+Nigéria,R2,Crédit,Prêt digital,Solvabilité,0.5,NG17,§5.2,Prêt responsable et suivi de la performance pour institutions CBN; solvabilité spécifique DEON à consolider.,Proposé IA
+Égypte,R2,Crédit,Prêt digital,Solvabilité,ND,,,Contrôle précis non vérifié; restriction ≠ dispositif prudentiel,Proposé IA
+Maroc,R3,Opérationnel,Services numériques,Continuité,0.5,MA3,Partie I pp. 9–11,Obligations de sécurité limitées aux entités dans le champ; continuité à préciser,Proposé IA
+France,R3,Opérationnel,Services numériques,Continuité,1,FR2,art. 11,Plans de réponse et rétablissement ICT,Proposé IA
+Nigéria,R3,Opérationnel,Services numériques,Continuité,1,NG9,§37.5; annexe dossier,Audits et continuité / résilience des systèmes des acteurs visés,Proposé IA
+Égypte,R3,Opérationnel,Services numériques,Continuité,1,EG4,§2-2-3-10,Plan de continuité et tests des prestataires de paiement; périmètre sectoriel.,Proposé IA
+Maroc,R4,Fraude,Intermédiation,Sanctions et contrôle,0.5,MA6,Partie I pp. 2–3,Contrôles internes et traçabilité des établissements de paiement,Proposé IA
+France,R4,Fraude,Intermédiation,Sanctions et contrôle,1,FR1,titre VI,Prévention et interdiction des abus de marché crypto,Proposé IA
+Nigéria,R4,Fraude,Intermédiation,Sanctions et contrôle,1,NG9,§26.2 et §10.7,"Surveillance transactions et portefeuilles, contrôle des opérations P2P",Proposé IA
+Égypte,R4,Fraude,Intermédiation,Sanctions et contrôle,ND,,,Contrôle précis non vérifié; restriction ≠ dispositif prudentiel,Proposé IA
+Maroc,R5,Blanchiment,Crypto,Traçabilité transferts,ND,MA26,Partie I pp. 12–14,LCB-FT générale documentée; traçabilité des transferts crypto non démontrée.,Proposé IA
+France,R5,Blanchiment,Crypto,Traçabilité transferts,1,FR3,art. 14–17,Traçabilité des transferts crypto concernés; compléter AML national,Proposé IA
+Nigéria,R5,Blanchiment,Crypto,Traçabilité transferts,1,NG9,§26,"CDD, surveillance, déclaration et Travel Rule",Proposé IA
+Égypte,R5,Blanchiment,Crypto,Traçabilité transferts,ND,EG9,FRA 140/2023,Identification numérique non bancaire ne démontre pas la traçabilité des transferts crypto.,Proposé IA
+Maroc,R6,Conservation,Crypto,Ségrégation,ND,MA1,Partie I pp. 4–5,Fonds SFC ≠ ségrégation des cryptoactifs.,Proposé IA
+France,R6,Conservation,Crypto,Ségrégation,1,FR1,"art. 70,75",Ségrégation fonds et actifs clients,Proposé IA
+Nigéria,R6,Conservation,Crypto,Ségrégation,0.5,NG9,§24.31,Ségrégation des réserves stablecoins (§24.31) ≠ ségrégation universelle des cryptoactifs en conservation.,Proposé IA
+Égypte,R6,Conservation,Crypto,Ségrégation,ND,,,Contrôle précis non vérifié; restriction ≠ dispositif prudentiel,Proposé IA
+Maroc,R7,Technologique,Smart contracts,Audit du code,ND,,,Contrôle précis non vérifié; restriction ≠ dispositif prudentiel,Proposé IA
+France,R7,Technologique,Smart contracts,Audit du code,0.5,FR11,art. 36,"Robustesse smart contracts de partage de données, non tous DeFi",Proposé IA
+Nigéria,R7,Technologique,Smart contracts,Audit du code,0.5,NG9,§37.5,"Audits smart contracts des services visés, pas tous protocoles",Proposé IA
+Égypte,R7,Technologique,Smart contracts,Audit du code,ND,,,Contrôle précis non vérifié; restriction ≠ dispositif prudentiel,Proposé IA
+Maroc,R8,Juridique,DeFi,Responsabilité,0.5,MA18,Partie I pp. 6–8,Droit commun des obligations; responsabilité des DAO non établie,Proposé IA
+France,R8,Juridique,DeFi,Responsabilité,0.5,FR1,"cons. 22, art. 59",Acteurs identifiables; responsabilités protocoles autonomes non résolues,Proposé IA
+Nigéria,R8,Juridique,DeFi,Responsabilité,0.5,NG9,"§6.7, §18",Acteurs identifiables soumis à agrément; pas de régime DAO démontré,Proposé IA
+Égypte,R8,Juridique,DeFi,Responsabilité,0.5,EG3,art. 206,"Responsabilité des personnes exerçant activité crypto sans licence, pas responsabilité DAO",Proposé IA
+Maroc,R9,Systémique,Finance numérique,Supervision interdépendances,ND,,,Contrôle précis non vérifié; restriction ≠ dispositif prudentiel,Proposé IA
+France,R9,Systémique,Finance numérique,Supervision interdépendances,0.5,FR1,"art. 43, 117–119",Qualification des ART/EMT importants et supervision/coordination EBA; ne mesure pas les interdépendances DeFi.,Proposé IA
+Nigéria,R9,Systémique,Finance numérique,Supervision interdépendances,0.5,NG9,"§17, §24.17–21",Exigences supplémentaires et stress réserve; interconnexion DeFi non mesurée,Proposé IA
+Égypte,R9,Systémique,Finance numérique,Supervision interdépendances,ND,,,Contrôle précis non vérifié; restriction ≠ dispositif prudentiel,Proposé IA

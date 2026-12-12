@@ -1,0 +1,10 @@
+Risk_ID,Risk_Category,Activity,Criterion_ID,Expected_Legal_Control,International_Reference,Mapping_Justification
+R1,Liquidité,Stablecoins,D4.5,Réserves et remboursement,FSB / IOSCO / GAFI selon activité,Contrôle spécifique à vérifier séparément
+R2,Crédit,Prêt digital,D1.3,Solvabilité,FSB / IOSCO / GAFI selon activité,Contrôle spécifique à vérifier séparément
+R3,Opérationnel,Services numériques,D6.5,Continuité,FSB / IOSCO / GAFI selon activité,Contrôle spécifique à vérifier séparément
+R4,Fraude,Intermédiation,D3.4,Sanctions et contrôle,FSB / IOSCO / GAFI selon activité,Contrôle spécifique à vérifier séparément
+R5,Blanchiment,Crypto,D8.5,Traçabilité transferts,FSB / IOSCO / GAFI selon activité,Contrôle spécifique à vérifier séparément
+R6,Conservation,Crypto,D4.3,Ségrégation,FSB / IOSCO / GAFI selon activité,Contrôle spécifique à vérifier séparément
+R7,Technologique,Smart contracts,D5.2,Audit du code,FSB / IOSCO / GAFI selon activité,Contrôle spécifique à vérifier séparément
+R8,Juridique,DeFi,D5.4,Responsabilité,FSB / IOSCO / GAFI selon activité,Contrôle spécifique à vérifier séparément
+R9,Systémique,Finance numérique,D3.5,Supervision interdépendances,FSB / IOSCO / GAFI selon activité,Contrôle spécifique à vérifier séparément

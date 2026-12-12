@@ -1,0 +1,4 @@
+Scenario,N_reformes,Realisation,Indice_initial,Indice_simule
+Prudent,4,0.5,55.05,64.05
+Equilibre,9,0.5,55.05,72.15
+Ambitieux,12,0.5,55.05,72.9

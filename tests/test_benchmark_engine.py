@@ -77,3 +77,12 @@ def test_contribution_union_and_uncertainty():
     pd.testing.assert_series_equal(af,af2)
     assert abs(pareto(dimension_scores(A))['Contribution (%)'].sum()-100)<1e-8
     assert uncertainty(s,BASE_WEIGHTS,delta=10,draws=20)['Top 5 (%)'].between(0,100).all()
+
+
+def test_legal_matrix_covers_every_criterion_and_country():
+    from src.legal_matrix import dimension_table, inventory_view, capital_view, sandbox_table
+    from src.comparative_analysis import COUNTRIES
+    html = ''.join(dimension_table(A, d) for d in sorted(set(A.Dimension_ID)))
+    assert html.count('<tr><th>') - len(set(A.Dimension_ID)) == 40
+    assert all(c in html for c in COUNTRIES)
+    assert len(inventory_view()) > 100 and len(capital_view()) > 0 and 'Programme' in sandbox_table()

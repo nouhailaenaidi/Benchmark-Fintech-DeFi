@@ -204,7 +204,7 @@ def quadrant(sc, f_cut=60, i_cut=70):
     fig.add_shape(type='line', x0=25, x1=105, y0=i_cut, y1=i_cut, line=dict(color='#8EB69B', dash='dot'))
     for x, y, t, al in [(103, 98.5, 'Gains rapides', 'right'), (27, 98.5, 'Réformes structurantes', 'left'), (103, 42, 'À planifier', 'right'), (27, 42, 'À différer', 'left')]:
         fig.add_annotation(x=x, y=y, text=f'<b>{t}</b>', showarrow=False, xanchor=al, font=dict(size=12, color='#235347'))
-    fig.add_trace(go.Scatter(x=z.F, y=z.I, mode='markers+text', text=[i.replace('REC', '') for i in z.index], textposition='middle center',
+    fig.add_trace(go.Scatter(x=z.F, y=z.I, mode='markers+text', text=[str(int(r)) for r in z.Rang], textposition='middle center',
                              textfont=dict(color='#FFFFFF', size=11, family='Arial'),
                              marker=dict(size=24 + z.G / 100 * 26, color=z.Score, colorscale=[[0, '#C98B6B'], [.5, '#59866B'], [1, '#0B2B26']], cmin=35, cmax=85,
                                          line=dict(color='#FFFFFF', width=1.5), colorbar=dict(title='Priorité', thickness=10, len=.6)),

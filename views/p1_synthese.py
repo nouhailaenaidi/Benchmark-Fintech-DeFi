@@ -36,12 +36,12 @@ with c2, st.container(border=True, height=250):
     for k, r in worst.iterrows():
         st.markdown(f'- **{names[k]}** : {r["Écart"]:.0f} pts de retard (référence : {r["Pays de référence"].split(" / ")[0]})')
     if len(close):
-        st.caption('À niveau ou proche (≤ 15 pts) : ' + ', '.join(names[k] for k in close.index) + '.')
+        st.caption('À niveau ou proche (≤ 15 pts) : ' + ', '.join(names[k] for k in close.index) + '.' + (' LCB-FT : hors prestataires d’actifs virtuels, non comparables.' if 'D8' in close.index else ''))
 with c3, st.container(border=True, height=250):
     st.markdown('##### Réformes prioritaires')
     for rid, r in top3.iterrows():
         st.markdown(f'**{int(r.Rang)}.** {r.Title}')
-    st.caption('Classement détaillé et robustesse dans « Recommandations ».')
+    st.caption('Classement détaillé dans « Recommandations ».')
 
 section('03', 'Cinq réformes à engager en priorité')
 st.caption('Score de priorité sur 100, combinant écart constaté, impact, transposabilité, faisabilité et efficience.')

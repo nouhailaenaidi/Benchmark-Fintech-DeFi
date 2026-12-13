@@ -2,7 +2,7 @@ import pandas as pd
 import streamlit as st
 from components.benchmark_ui import (data, chart, header, section, pill, gap_matrix, gap_bars, criteria_gap_bars, heat, rank_matrix)
 from src.benchmark_engine import COUNTRIES, FOREIGN, LEGAL_PROXIMITY, pareto, reference_note
-from components.benchmark_ui import risk_matrix, pareto_chart, legend_status
+from components.benchmark_ui import pareto_chart
 
 D = data()
 d, dg, cg, names, sc = D['d'], D['dg'], D['cg'], D['names'], D['scored']
@@ -25,16 +25,10 @@ with tab1:
     st.info('Les critères non applicables au Maroc (restriction sur les prestataires d’actifs virtuels) sont exclus du calcul de la dimension LCB-FT ; '
             'l’absence d’écart sur cette dimension ne signifie pas absence de besoin de réforme.', icon=':material/info:')
 
-    st.caption('Convention conservée : ND et NA marocains reçoivent 50 points si une référence étrangère chiffrée existe. Ce ne sont pas des écarts observés.')
     section('04','Concentration des écarts — Pareto')
-    p=pareto(d)
     with st.container(border=True):
-        chart(pareto_chart(p,names))
-        st.caption('Écarts mesurés sur le périmètre commun, pondérés par dimension ; convention ND/NA exclue.')
-    section('05','Couverture réglementaire des risques')
-    with st.container(border=True):
-        legend_status(); chart(risk_matrix())
-        st.caption('Couverture des contrôles réglementaires du corpus ; ni probabilité de perte ni mesure du risque résiduel réel.')
+        chart(pareto_chart(pareto(d),names))
+        st.caption('Part de chaque dimension dans l’écart pondéré total du Maroc, sur le périmètre commun.')
 
 with tab2:
     section('01', 'Matrice des pays de référence', '★ : pays disposant de la meilleure couverture sur la dimension.')
